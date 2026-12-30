@@ -1,0 +1,4 @@
+version=0.3.1
+file=LightOfficePdf-0.3.1.zip
+sha256=9284e118bac1eb29a23ee3177463222695729643cd16831c7a8ca63a1f50f33b
+note=업데이트 확인 단추를 넣었습니다. (도움말 메뉴)

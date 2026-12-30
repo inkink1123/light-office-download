@@ -1,0 +1,4 @@
+version=0.1.1
+file=LightOfficeSheet-0.1.1.zip
+sha256=c7c868a0f52cc96b6c6ed3fb9e83d6edfe6f4f2da64574f3acb4888b86f8d262
+note=업데이트 확인 단추를 넣었습니다. (도움말 메뉴)

@@ -1,4 +1,6 @@
-version=0.3.1
-file=LightOfficePdf-0.3.1.zip
-sha256=9284e118bac1eb29a23ee3177463222695729643cd16831c7a8ca63a1f50f33b
-note=업데이트 확인 단추를 넣었습니다. (도움말 메뉴)
+version=0.4.0
+file=LightOfficePdf-0.4.0.zip
+sha256=14fffc16fd77cefca13b92d9e9d75cfc53f3b95e963d28df3ab57081a7285972
+note=탐색기 미리 보기 창에서 쓸 수 있습니다. (도움말 메뉴)
+note=PDF 기본 프로그램으로 설정할 수 있습니다. (도움말 메뉴)
+note=프로그램 아이콘을 넣었습니다.

@@ -1,0 +1,4 @@
+version=0.1.0
+file=LightOfficeHwp-0.1.0.zip
+sha256=b9c58bd381c2276801b80a56c8d7368352f88cade305941595e5ab87088c378c
+note=첫 시험판입니다. .hwp와 .hwpx를 열고 고치고 저장합니다.

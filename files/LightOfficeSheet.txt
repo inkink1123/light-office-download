@@ -1,4 +1,4 @@
-version=0.3.1
-file=LightOfficeSheet-0.3.1.zip
-sha256=fdba9ca841421632017fe9cc0ec6595e1855c595c996838e3e8ebdd07afdc12d
-note=윈도우가 늘 관리자 권한으로 도는 PC에서 탐색기 미리 보기가 안 뜨던 문제를 고쳤습니다.
+version=0.4.0
+file=LightOfficeSheet-0.4.0.zip
+sha256=e30b11a5056cbb7458b61f046ce9e4eed806f4e26b3f0592d709f1a2cdfcfa2e
+note=Claude 채팅 창(보기 메뉴, F7)이 생겼습니다. Claude Code가 깔린 PC에서 말로 시키면 열린 문서를 바로 고칩니다. 차트, 조건부 서식, 목록에서 고르는 칸도 만들 수 있습니다.

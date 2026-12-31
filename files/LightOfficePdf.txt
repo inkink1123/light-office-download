@@ -1,4 +1,4 @@
-version=0.6.1
-file=LightOfficePdf-0.6.1.zip
-sha256=7cec1ec6535db7a1b030fa176a06f754c9b651077314a50790fbe232de07da0f
-note=윈도우가 늘 관리자 권한으로 도는 PC에서 탐색기 미리 보기가 안 뜨던 문제를 고쳤습니다.
+version=0.7.0
+file=LightOfficePdf-0.7.0.zip
+sha256=83685a34f5ba29225375be018df265eaacf5db058c3a94a161502752e35589ce
+note=Claude 채팅 창(보기 메뉴, F7)이 생겼습니다. Claude Code가 깔린 PC에서 말로 시키면 열린 PDF를 읽고 바로 고칩니다. 글자 바꾸기, 쪽 정리, 쪽 번호, 워터마크, 형광펜, 책갈피를 할 수 있습니다.

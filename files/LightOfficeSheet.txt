@@ -1,4 +1,6 @@
-version=0.1.1
-file=LightOfficeSheet-0.1.1.zip
-sha256=c7c868a0f52cc96b6c6ed3fb9e83d6edfe6f4f2da64574f3acb4888b86f8d262
-note=업데이트 확인 단추를 넣었습니다. (도움말 메뉴)
+version=0.2.0
+file=LightOfficeSheet-0.2.0.zip
+sha256=23d599ef84770ed0128c4d3daedaf47601005dbfbdc7d809efb5845e0393f4d4
+note=이름이 '한일 엑셀'로 바뀌었습니다.
+note=탐색기 미리 보기 창에서 쓸 수 있습니다. (도움말 메뉴)
+note=프로그램 아이콘을 넣었습니다.

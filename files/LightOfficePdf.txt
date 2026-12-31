@@ -1,6 +1,5 @@
-version=0.4.0
-file=LightOfficePdf-0.4.0.zip
-sha256=14fffc16fd77cefca13b92d9e9d75cfc53f3b95e963d28df3ab57081a7285972
-note=탐색기 미리 보기 창에서 쓸 수 있습니다. (도움말 메뉴)
-note=PDF 기본 프로그램으로 설정할 수 있습니다. (도움말 메뉴)
-note=프로그램 아이콘을 넣었습니다.
+version=0.5.0
+file=LightOfficePdf-0.5.0.zip
+sha256=b8ef878ae4c478613d1fc2fdfcca0a29c59ae9213651a4c3cbc14a9f82d8fd6a
+note=이름이 '한일 PDF'로 바뀌었습니다.
+note=다른 PDF 프로그램이 깔려 있어도 탐색기 미리 보기가 이 프로그램으로 나옵니다.

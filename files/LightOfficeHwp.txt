@@ -1,5 +1,6 @@
-version=0.2.0
-file=LightOfficeHwp-0.2.0.zip
-sha256=b7dbd3c32aa3790b28f1e10cb87ec1f19832e6542890a8093687e38e37c10109
-note=Claude 채팅 창이 생겼습니다. 보기 메뉴나 F11로 켜면 열어 둔 문서를 Claude가 읽고 고칩니다. (Claude Code와 Claude 구독 필요)
-note=표가 여러 쪽에 걸친 문서를 고칠 때 쪽 번호와 자리가 틀리거나 멈추던 것을 고쳤습니다.
+version=0.3.0
+file=LightOfficeHwp-0.3.0.zip
+sha256=7cd75397e24ef11a2b8399936a28b94ab55177a13ea855094744803535cd8360
+note=그림을 넣을 수 있습니다. 입력 > 그림, 끌어다 놓기, 복사한 그림이나 화면 캡처를 Ctrl+V.
+note=그림을 누르고 모서리를 끌면 크기가 바뀝니다. 두 번 누르면 mm로 적거나 글과의 배치를 바꿀 수 있습니다.
+note=Claude 채팅 창에서도 그림의 크기와 자리를 바꿀 수 있습니다.

@@ -1,4 +1,5 @@
-version=0.1.0
-file=LightOfficeHwp-0.1.0.zip
-sha256=b9c58bd381c2276801b80a56c8d7368352f88cade305941595e5ab87088c378c
-note=첫 시험판입니다. .hwp와 .hwpx를 열고 고치고 저장합니다.
+version=0.2.0
+file=LightOfficeHwp-0.2.0.zip
+sha256=b7dbd3c32aa3790b28f1e10cb87ec1f19832e6542890a8093687e38e37c10109
+note=Claude 채팅 창이 생겼습니다. 보기 메뉴나 F11로 켜면 열어 둔 문서를 Claude가 읽고 고칩니다. (Claude Code와 Claude 구독 필요)
+note=표가 여러 쪽에 걸친 문서를 고칠 때 쪽 번호와 자리가 틀리거나 멈추던 것을 고쳤습니다.

@@ -1,5 +1,4 @@
-version=0.6.0
-file=LightOfficePdf-0.6.0.zip
-sha256=95c1aed2d929259eb647c79f4dee1e8a1a6fba7bc058f5e6fc01b09decea3f7b
-note=이름이 '한 PDF'로 바뀌었습니다.
-note=시작 메뉴에 넣어 윈도우 키로 찾을 수 있습니다. (도움말 메뉴)
+version=0.6.1
+file=LightOfficePdf-0.6.1.zip
+sha256=7cec1ec6535db7a1b030fa176a06f754c9b651077314a50790fbe232de07da0f
+note=윈도우가 늘 관리자 권한으로 도는 PC에서 탐색기 미리 보기가 안 뜨던 문제를 고쳤습니다.

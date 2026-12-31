@@ -1,5 +1,4 @@
-version=0.3.0
-file=LightOfficeSheet-0.3.0.zip
-sha256=374700ee23f3290dde1d86e6f28f8f0cb6d0db00e8cbfdf84ee249eef8a36b3e
-note=이름이 '한 Excel'로 바뀌었습니다.
-note=시작 메뉴에 넣어 윈도우 키로 찾을 수 있습니다. (도움말 메뉴)
+version=0.3.1
+file=LightOfficeSheet-0.3.1.zip
+sha256=fdba9ca841421632017fe9cc0ec6595e1855c595c996838e3e8ebdd07afdc12d
+note=윈도우가 늘 관리자 권한으로 도는 PC에서 탐색기 미리 보기가 안 뜨던 문제를 고쳤습니다.

@@ -1,4 +1,7 @@
-version=0.14.1
-file=LightOfficeSheet-0.14.1.zip
-sha256=9a62ee49f6de4615845d60f54b5dcd3db9e21929458027e90400d83ab1100575
-note=복사한 표를 엑셀, 워드, 한글, 메일에 붙일 때 서식과 열 너비까지 넘어갑니다. 전에는 글만 붙을 수 있었습니다.
+version=0.15.0
+file=LightOfficeSheet-0.15.0.zip
+sha256=c6f51152dfeaaa348899d67fdebf22352693265fbb53efabcb9e0c7862bd0cc2
+note=수식이 쓰는 칸들이 저마다 다른 색의 점선 테두리로 보입니다.
+note=#DIV/0! 같은 오류 칸에 마우스를 올리면 까닭과 고치는 법이 나옵니다.
+note=새 함수 GROUPBY, PIVOTBY, PERCENTOF, TRIMRANGE. =GROUPBY(A1:A99,F1:F99,SUM)처럼 수식 하나로 묶어서 합계를 냅니다.
+note=A1:.C999처럼 점을 찍으면 뒤쪽 빈 줄을 뺀 범위가 됩니다.

@@ -1,5 +1,5 @@
-version=0.12.0
-file=LightOfficeHwp-0.12.0.zip
-sha256=6d53b0296d7aafefa847fd0aa9caac4694084c42550ed5bc678da43c8151ea0b
-note=복사한 글과 표를 워드, 엑셀, 메일에 붙이면 글자 모양과 표까지 넘어갑니다.
-note=엑셀, 워드, 웹에서 복사한 표가 표로 붙습니다. 글만 붙이려면 Ctrl+Shift+V를 누릅니다.
+version=0.13.0
+file=LightOfficeHwp-0.13.0.zip
+sha256=5ec18c84020079c341064da8a897e34df0ac681d5e8d7249f2c7ba2469106a3e
+note=마우스로 글을 고르면 바로 옆에 복사, 글자 크기, 진하게, 색, 형광펜, Claude 단추가 뜹니다. 보기 탭에서 끌 수 있습니다.
+note=낱말을 두 번 누른 뒤 곧바로 다른 곳을 누르면 문단 전체가 골라지던 것을 고쳤습니다.

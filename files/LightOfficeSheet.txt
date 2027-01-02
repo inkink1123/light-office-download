@@ -1,6 +1,5 @@
-version=0.13.0
-file=LightOfficeSheet-0.13.0.zip
-sha256=db8ade990b6ba4d53698c73999abd9fe670272189b8b049452d247fd25669205
-note=슬라이서: 표와 피벗 테이블을 단추로 눌러 거릅니다(삽입 탭). 엑셀에서 만든 슬라이서도 보이고 눌러집니다.
-note=도형, 그림, 차트를 Ctrl이나 Shift를 누른 채 여러 개 골라 함께 옮기고, 맞추고, 앞뒤 순서를 바꿉니다.
-note=전체 화면(Ctrl+Shift+F1)이 보기 탭에 생겼습니다.
+version=0.14.0
+file=LightOfficeSheet-0.14.0.zip
+sha256=e19f15235498a528aa963cbf453ca7b9f8cceb053c1cf3fbe0565293d04a14b3
+note=화면을 새로 다듬었습니다. 제목 줄과 리본이 하나로 이어지고, 명령 찾기가 가운데로 왔습니다.
+note=대화 상자, 알림 창, 필터 창, 펼침 메뉴, 스크롤 막대가 모두 새 모양입니다.

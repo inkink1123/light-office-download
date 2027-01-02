@@ -1,5 +1,5 @@
-version=0.11.0
-file=LightOfficeHwp-0.11.0.zip
-sha256=957edb0e26b6c70096b3154d02a084db7b4b65a6f1201d2d8a9e506d25c51410
-note=화면을 새로 다듬었습니다. 제목 줄과 리본이 하나로 이어지고, 명령 찾기가 가운데로 왔습니다.
-note=대화 상자, 알림 창, 펼침 메뉴, 스크롤 막대가 모두 새 모양입니다.
+version=0.12.0
+file=LightOfficeHwp-0.12.0.zip
+sha256=6d53b0296d7aafefa847fd0aa9caac4694084c42550ed5bc678da43c8151ea0b
+note=복사한 글과 표를 워드, 엑셀, 메일에 붙이면 글자 모양과 표까지 넘어갑니다.
+note=엑셀, 워드, 웹에서 복사한 표가 표로 붙습니다. 글만 붙이려면 Ctrl+Shift+V를 누릅니다.
